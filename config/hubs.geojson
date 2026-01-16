@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "hub_id": "cushing",
+        "name": "Cushing",
+        "country": "US",
+        "region": "us_midcontinent",
+        "hub_type": "storage",
+        "capacity_bbl": 90000000,
+        "feature_type": "roi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-96.92, 35.78],
+            [-96.58, 35.78],
+            [-96.58, 36.12],
+            [-96.92, 36.12],
+            [-96.92, 35.78]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "hub_id": "cushing",
+        "name": "Cushing",
+        "country": "US",
+        "region": "us_midcontinent",
+        "hub_type": "storage",
+        "capacity_bbl": 90000000,
+        "feature_type": "anchorage"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-96.86, 35.86],
+            [-96.70, 35.86],
+            [-96.70, 36.02],
+            [-96.86, 36.02],
+            [-96.86, 35.86]
+          ]
+        ]
+      }
+    }
+  ]
+}

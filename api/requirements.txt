@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg
+pydantic
+pydantic-settings
+geoalchemy2
+shapely
+numpy
+pandas
+httpx
+prefect
+scipy
+pyyaml
+pytest
